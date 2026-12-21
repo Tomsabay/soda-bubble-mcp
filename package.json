@@ -1,0 +1,31 @@
+{
+  "name": "@soda-labs/bubble-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial community MCP Server & Live Developer Inspector for Soda Labs Bubble Protocol (GC-MPC User Interactor Proxy + 7-Chain EVM Host Contracts).",
+  "type": "module",
+  "main": "src/server.mjs",
+  "bin": {
+    "bubble-mcp": "bin/bubble-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node bin/bubble-mcp.mjs",
+    "test": "node --test test/bubble-mcp.test.mjs",
+    "test:live": "LIVE_TEST=1 node --test test/bubble-mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "soda-labs",
+    "bubble-protocol",
+    "gc-mpc",
+    "garbled-circuits",
+    "privacy",
+    "evm",
+    "claude",
+    "cursor"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
